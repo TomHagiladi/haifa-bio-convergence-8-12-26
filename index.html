@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>הנחיות לתרגול - מהרעיון להגשה, חיפה 8.12.2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --g:#75B743; --gd:#5E9A28; --gdd:#3F6E1C; --gp:#EDF5E4; --gt:#F5FAF0;
+  --red:#AF242A; --ink:#3A3936; --muted:#5F5D59; --line:#E2E7DB;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:'Heebo',Arial,sans-serif;color:var(--ink);background:#fff;font-size:21px;line-height:1.7}
+.skip-link{position:absolute;top:-100%;right:0;background:var(--gdd);color:#fff;padding:.75rem 1.5rem;font-weight:700;z-index:200;text-decoration:none}
+.skip-link:focus{top:0;outline:3px solid #f59e0b;outline-offset:2px}
+a:focus-visible,button:focus-visible,textarea:focus-visible,[tabindex]:focus-visible{outline:3px solid #f59e0b;outline-offset:3px;border-radius:4px}
+.wrap{max-width:1500px;margin:0 auto;padding:0 48px}
+header{background:var(--gt);border-bottom:3px solid var(--g);padding:28px 0 24px}
+header .wrap{display:flex;align-items:center;gap:30px}
+header .ht{flex:1}
+header img{width:190px;display:block;margin-right:auto}
+h1{font-size:42px;line-height:1.2;color:var(--gdd);margin:0 0 6px;font-weight:800}
+.sub{color:var(--muted);margin:0;font-size:21px}
+nav{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+nav ul{list-style:none;margin:0;padding:12px 0;display:flex;flex-wrap:wrap;gap:8px 12px}
+nav a{display:inline-block;color:var(--gdd);text-decoration:none;font-weight:700;font-size:19px;padding:8px 18px;border-radius:24px;background:var(--gp);min-height:44px;line-height:28px}
+nav a:hover{background:#dcebcb}
+main{padding:10px 0 30px}
+section{padding-top:20px;margin-bottom:10px}
+h2{font-size:34px;color:var(--gdd);margin:30px 0 12px;font-weight:800;border-bottom:2px solid var(--gp);padding-bottom:8px}
+h3{font-size:26px;color:var(--ink);margin:30px 0 8px;font-weight:800}
+p{margin:10px 0}
+ol,ul{padding-right:28px;margin:10px 0}
+li{margin:8px 0}
+.ltr{direction:ltr;unicode-bidi:isolate;font-family:Consolas,monospace;font-size:19px;background:#f4f6f8;border:1px solid #e3e8ee;border-radius:4px;padding:2px 10px;display:inline-block}
+.en{direction:ltr;unicode-bidi:isolate}
+.free{background:#eef6ff;border:1px solid #cddff3;border-right:7px solid #3b7bbf;border-radius:10px;padding:16px 22px;margin:20px 0;font-size:21px}
+.dl{display:inline-block;background:var(--gdd);color:#fff;text-decoration:none;font-weight:800;font-size:22px;border-radius:30px;padding:12px 30px;min-height:48px}
+.dl:hover{background:#2f5414}
+.ex{border:1.5px solid var(--line);border-right:7px solid var(--g);border-radius:12px;padding:6px 22px 16px;margin:18px 0;background:#fff}
+.ex h3{margin-top:14px}
+.ex[id],section[id]{scroll-margin-top:84px}
+.meta{color:var(--muted);font-size:19px;margin:4px 0}
+.copy{background:var(--gt);border:1.5px solid var(--line);border-radius:10px;padding:14px 18px;margin:12px 0}
+.copy label{display:block;font-size:17px;font-weight:700;color:var(--gdd);margin-bottom:8px}
+.copy textarea{width:100%;font-family:'Heebo',Arial,sans-serif;font-size:21px;line-height:1.75;color:var(--ink);background:#fff;border:1.5px solid var(--line);border-radius:8px;padding:14px 16px;resize:vertical;direction:rtl;overflow:hidden;min-height:60px}
+.copy .btns{display:flex;gap:10px;margin-top:10px;flex-wrap:wrap}
+.cbtn,.rbtn{font-family:inherit;font-size:18px;font-weight:700;border:0;border-radius:22px;padding:8px 22px;min-height:44px;cursor:pointer}
+.cbtn{color:#fff;background:var(--gdd)}
+.cbtn:hover{background:#2f5414}
+.cbtn.done{background:var(--red)}
+.rbtn{color:var(--gdd);background:#fff;border:1.5px solid var(--g)}
+.ok{color:var(--gdd);font-weight:700}
+.bonus{color:#6a3d8a}
+.tip{background:#fff8e6;border:1px solid #f0dfae;border-right:7px solid #d4a017;border-radius:10px;padding:14px 20px;margin:14px 0}
+.warn{background:#fbf1f1;border:1px solid #efd3d3;border-right:7px solid var(--red);border-radius:10px;padding:14px 20px;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:20px}
+th{background:var(--gdd);color:#fff;text-align:right;padding:12px 14px}
+td{border-bottom:1px solid var(--line);padding:12px 14px;vertical-align:top}
+.table-scroll-wrapper{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1rem 0;border-radius:8px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+footer{background:var(--gt);border-top:3px solid var(--g);padding:26px 0 44px;margin-top:34px}
+.accessibility-statement{background:#fff;border:1px solid var(--line);border-radius:8px;padding:1.2rem 1.6rem;max-width:900px;margin:0 auto}
+.accessibility-statement h2{font-size:24px;margin-top:0}
+#live{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
+@media (max-width:1024px){ body{font-size:19px} .wrap{padding:0 28px} h1{font-size:34px} h2{font-size:29px} .grid2{grid-template-columns:1fr} }
+@media (max-width:768px){ nav{position:static} body{font-size:18px} h1{font-size:28px} h2{font-size:25px} h3{font-size:22px} header img{width:130px} .copy textarea{font-size:18px} }
+@media (max-width:480px){ .wrap{padding:0 14px} header .wrap{flex-direction:column-reverse;align-items:flex-start;gap:10px} header img{margin-right:0} h1{font-size:24px} nav a{font-size:16px;padding:8px 12px} .ex{padding:4px 14px 12px} }
+@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation-duration:.01ms !important;transition-duration:.01ms !important;scroll-behavior:auto !important}}
+</style>
+</head>
+<body>
+<a href="#main-content" class="skip-link">דלג לתוכן הראשי</a>
+
+<header>
+  <div class="wrap">
+    <div class="ht">
+      <h1>הנחיות לתרגול: מהרעיון להגשה</h1>
+      <p class="sub">סדנת קלוד קוד ליזמים &middot; אקסלרטור ביו-קונברג'נס, המרכז לחדשנות ויזמות, אוניברסיטת חיפה &middot; יום שלישי, 8.12.2026</p>
+    </div>
+    <img src="logo.png" alt="תום הגלעדי - הלוגו">
+  </div>
+</header>
+
+<nav aria-label="תוכן הדף">
+  <div class="wrap">
+    <ul>
+      <li><a href="#start">לפני שמתחילים</a></li>
+      <li><a href="#chrome">תרגול 1: התוסף לכרום</a></li>
+      <li><a href="#warmup">תרגול 2: חימום</a></li>
+      <li><a href="#work">תרגול 3: עבודת יזם</a></li>
+      <li><a href="#project">תרגול 4: קלוד מראיין אתכם</a></li>
+      <li><a href="#ask">איך מבקשים</a></li>
+      <li><a href="#sources">פטנטים ורשות החדשנות</a></li>
+      <li><a href="#trouble">כשמשהו לא עובד</a></li>
+      <li><a href="#privacy">פרטיות</a></li>
+      <li><a href="#next">ממשיכים לבד</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main id="main-content">
+<div class="wrap">
+
+<p class="free"><b>חשוב לדעת:</b> כל הבקשות כאן הן הצעות. אפשר להשתמש בהן כמו שהן, לערוך אותן כאן בתיבה לפני ההעתקה, או לכתוב משהו אחר לגמרי. הכפתור "החזרת הנוסח המקורי" מחזיר את הטקסט שהיה.</p>
+
+<section id="start" aria-labelledby="h-start">
+  <h2 id="h-start">לפני שמתחילים</h2>
+  <p><a class="dl" href="claude-code-kit-haifa-bio.zip" download>הורדת ערכת התרגול</a></p>
+  <ol>
+    <li><b>חלצו את הקובץ שהורד.</b> בחלונות: קליק ימני על הקובץ, ואז "חלץ הכל". במק: לחיצה כפולה. כדאי לחלץ לשולחן העבודה.</li>
+    <li><b>פתחו את אפליקציית קלוד</b>, ולחצו על
+      <span class="en">Code</span>
+      . לידה יכול להופיע <span class="en">Claude</span>, או <span class="en">Chat</span> ו-<span class="en">Cowork</span>. זה תלוי בחשבון, ושתי הצורות תקינות.</li>
+    <li><b>פתחו סשן חדש</b> בכפתור
+      <span class="en">New session</span>
+      , ובחרו את התיקייה "ערכת תרגול - חבישה חכמה".</li>
+    <li><b>מודל ומאמץ:</b> השאירו את ברירת המחדל (<span class="en">Opus 5.5</span>), במאמץ בינוני (<span class="en">Medium</span>). טבעת השימוש מתקרבת לסוף? עברו ל-<span class="en">Sonnet 5.5</span>, שחסכוני יותר במכסה.</li>
+    <li><b>ההוכחה שהכול עובד:</b> כתבו "שלום". מופיעה תשובה? מצוין, ממשיכים לתרגול 1.</li>
+  </ol>
+  <p class="tip"><b>על מה עובדים?</b> בוחרים: <b>ערכת התרגול</b>, "חבישה חכמה", מיזם בדוי: חבישה עם חיישן שמתריע על זיהום בפצע. הכול בה בדוי - השמות, הראיונות והמספרים. או <b>המיזם שלכם</b>: בחרו את התיקייה שלו במחשב, בלי החלק הסודי ובלי פרטים של מטופלים.</p>
+</section>
+
+<section id="chrome" aria-labelledby="h-chrome">
+  <h2 id="h-chrome">תרגול 1: התוסף לכרום</h2>
+  <p>קלוד פועל בתוך הכרום שלכם, בחשבונות שאתם כבר מחוברים אליהם: פותח אתרים, קורא, ואוסף לטבלה. כך כל תרגול בהמשך יכול להשתמש בו - מאגרי פטנטים, אתרים של מתחרים, והאתר של רשות החדשנות.</p>
+  <p class="meta">צריך: מנוי בתשלום (אותו מנוי של קלוד קוד) ודפדפן כרום. כ-10 דקות, כולל ההתקנה.</p>
+  <ol>
+    <li>מתקינים את התוסף של קלוד <a href="https://chromewebstore.google.com/detail/claude/fcoeoabgfenejglbffodgkkbkcdhcgfn">מחנות התוספים של כרום</a>.</li>
+    <li>מתחברים בתוסף לאותו חשבון של קלוד קוד.</li>
+    <li>באפליקציה של קלוד: בהגדרות מחפשים
+      <span class="en">Preferred browser</span>
+      , ובוחרים
+      <span class="en">Chrome</span>
+      . בלי זה, קלוד משתמש בדפדפן פנימי משלו.</li>
+  </ol>
+  <p>בפעם הראשונה בכל אתר, קלוד מבקש אישור. מאשרים.</p>
+  <p class="tip">שיניתם את ההגדרה באמצע שיחה? כתבו לקלוד שעברתם לכרום, או פתחו סשן חדש.</p>
+  <p class="warn"><b>הוא פועל בשמכם.</b> מאשרים כל שליחה, ולא נותנים לו לגלוש בבנק, בתיק רפואי, או במערכת עם מידע על מטופלים.</p>
+  <p>הניסיון הראשון:</p>
+  <div class="copy">
+    <label for="t-c1">אפשר לערוך כאן לפני ההעתקה</label>
+<textarea id="t-c1" rows="3">פתח בכרום את גוגל פטנטים, וחפש פטנטים על חבישה שמודדת חומציות בפצע. ספר לי בשלוש שורות על שלוש התוצאות הראשונות, עם קישור לכל אחת.</textarea>
+    <div class="btns"><button type="button" class="cbtn" data-copy="t-c1">העתק</button><button type="button" class="rbtn" data-reset="t-c1">החזרת הנוסח המקורי</button></div>
+  </div>
+  <p class="bonus"><b>סיימתם מוקדם?</b></p>
+  <div class="copy">
+    <label for="t-c2">אפשר לערוך כאן לפני ההעתקה</label>
+<textarea id="t-c2" rows="3">פתח בכרום את האתר של רשות החדשנות, ומצא את מסלול תנופה. סכם לי בחמש נקודות: למי הוא מתאים, כמה כסף, ומתי ההגשה הבאה.</textarea>
+    <div class="btns"><button type="button" class="cbtn" data-copy="t-c2">העתק</button><button type="button" class="rbtn" data-reset="t-c2">החזרת הנוסח המקורי</button></div>
+  </div>
+  <p class="ok">הצלחתם אם: ראיתם את קלוד פותח את הדף בכרום שלכם, והתשובה מבוססת על מה שהיה בדף.</p>
+  <p class="tip"><b>נתקעתם בהתקנה?</b> ממשיכים לתרגול 2, ומרימים יד. אני מגיע אליכם.</p>
+</section>
+
+<section id="warmup" aria-labelledby="h-warmup">
+  <h2 id="h-warmup">תרגול 2: חימום - מה יש בתיקייה?</h2>
+  <p>היכרות עם הערכה, בלי לשנות כלום: קלוד קורא את כל הקבצים ומסדר לכם מפה.</p>
+  <p class="meta">התיקייה: כל הערכה. התרגול לא משנה שום קובץ.</p>
+  <div class="copy">
+    <label for="t-w1">אפשר לערוך כאן לפני ההעתקה</label>
+<textarea id="t-w1" rows="3">עבור על התיקייה הזו ועל כל תיקיות המשנה שלה, והכן לי טבלה: שם הקובץ, מה יש בו בשורה אחת, ולמה הוא יכול לשמש. אל תשנה שום קובץ.</textarea>
+    <div class="btns"><button type="button" class="cbtn" data-copy="t-w1">העתק</button><button type="button" class="rbtn" data-reset="t-w1">החזרת הנוסח המקורי</button></div>
+  </div>
+  <p>ואז:</p>
+  <div class="copy">
+    <label for="t-w2">אפשר לערוך כאן לפני ההעתקה</label>
+<textarea id="t-w2" rows="2">פתח את קובץ הסקר, וספר לי בשלושה משפטים מי ענה עליו ומה שאלו.</textarea>
+    <div class="btns"><button type="button" class="cbtn" data-copy="t-w2">העתק</button><button type="button" class="rbtn" data-reset="t-w2">החזרת הנוסח המקורי</button></div>
+  </div>
+  <p class="ok">הצלחתם אם: מופיעה טבלה עם שורה לכל קובץ, ושלושה משפטים על הסקר.</p>
+  <p class="bonus"><b>סיימתם מוקדם?</b> "מה שלושת הדברים הכי מפתיעים בראיונות?"</p>
+</section>
+
+<section id="work" aria-labelledby="h-work">
+  <h2 id="h-work">תרגול 3: עבודת יזם</h2>
+  <p>התרגול המרכזי של הערב, כ-40 דקות. בוחרים מסלול אחד, על הערכה או על המיזם שלכם. התחילו במצב
+    <span class="en">Plan</span>
+    , ענו על השאלות, קראו את התוכנית ואשרו.</p>
+
+  <div class="ex">
+    <h3>מסלול א': מתחרים</h3>
+    <p>הסוכן מחפש ברשת, פותח את הדפים, ושומר טבלה עם קישורים בתיקייה. אתם פותחים את המקור של כל מספר חשוב: כל מספר שהבינה נותנת הוא הנחה, עד שפתחתם את המקור.</p>
+    <p class="meta">הקבצים: טיוטת הרעיון וקובץ החלופות. אפשר לבקש שיפתח את האתרים בכרום שלכם.</p>
+  <div class="copy">
+    <label for="t-3a">אפשר לערוך כאן לפני ההעתקה</label>
+<textarea id="t-3a" rows="5">אני רוצה טבלת מתחרים לחבישה חכמה, כדי לדעת מול מי אנחנו עומדים. הקבצים: טיוטת הרעיון וקובץ החלופות. חפש ברשת. אל תמציא שמות, מחירים או מספרים: כל שורה עם קישור שפתחת. זה מוכן כשיש 5 עד 10 שורות: שם, מה הם עושים, מחקר או מוצר, קישור, ומה שונה מאיתנו. לפני שאתה מתחיל, שאל אותי שאלות.</textarea>
+    <div class="btns"><button type="button" class="cbtn" data-copy="t-3a">העתק</button><button type="button" class="rbtn" data-reset="t-3a">החזרת הנוסח המקורי</button></div>
+  </div>
+    <p class="ok">הצלחתם אם: כל שורה עם קישור שפתחתם.</p>
+    <p class="tip"><b>המיזם שלכם?</b> אותה בקשה, עם החלקים שלכם:</p>
+  <div class="copy">
+    <label for="t-3a2">השלימו כאן את החלקים החסרים, ואז העתיקו</label>
+<textarea id="t-3a2" rows="5">אני רוצה טבלת מתחרים ל[המיזם שלי במשפט אחד], כדי לדעת מול מי אני עומד. הקבצים: [אילו קבצים בתיקייה מתארים את המיזם]. חפש ברשת. אל תמציא שמות, מחירים או מספרים: כל שורה עם קישור שפתחת. זה מוכן כשיש 5 עד 10 שורות: שם, מה הם עושים, מחקר או מוצר, קישור, ומה שונה ממני. לפני שאתה מתחיל, שאל אותי שאלות.</textarea>
+    <div class="btns"><button type="button" class="cbtn" data-copy="t-3a2">העתק</button><button type="button" class="rbtn" data-reset="t-3a2">החזרת הנוסח המקורי</button></div>
+  </div>
+    <p class="bonus"><b>השאלה שאף חיפוש לא יראה לכם:</b> מה יקרה כשחברה גדולה בתחום שלכם תוסיף את זה? מה עדיין יהיה קשה להעתיק?</p>
+  </div>
+
+  <div class="ex">
+    <h3>מסלול ב': פטנטים - מישהו כבר עשה את זה?</h3>
+    <p>פטנט הוא מסמך ציבורי, וכל אחד יכול לקרוא אותו בחינם. במקום לנחש מילות חיפוש, קלוד מראיין אתכם, כותב שאילתות, מחפש, ומחזיר טבלה. אתם פותחים את הקרובים ובודקים מה באמת שונה.</p>
+    <ol>
+      <li>תארו את הרעיון בשלושה משפטים - <b>בלי החלק הסודי.</b></li>
+      <li>קלוד מראיין אתכם, וכותב שאילתות באנגלית לכל מאגר.</li>
+      <li>הוא מחפש - גם בכרום שלכם, בגוגל פטנטים - ומחזיר טבלה עם קישורים.</li>
+      <li>אתם פותחים את שלושת הקרובים: התקציר, התביעה הראשונה (מה הפטנט מגן עליו), ושרטוט אחד.</li>
+      <li>חזרה לקלוד: "מה באמת שונה ברעיון שלי?"</li>
+    </ol>
+  <div class="copy">
+    <label for="t-3b">אפשר לערוך כאן לפני ההעתקה</label>
+<textarea id="t-3b" rows="9">אני רוצה לבדוק אם מישהו כבר רשם פטנט על רעיון דומה לשלי.
+1. קודם ראיין אותי. שאל שאלה אחת בכל פעם על הרעיון: הבעיה, החלקים העיקריים, איך הם עובדים יחד, ומה חדש בו. הזכר לי לא לשתף את החלק הסודי.
+2. כתוב שאילתת חיפוש באנגלית לכל מאגר: גוגל פטנטים, המאגר של רשות הפטנטים, המאגר של וויפו, והמאגר האירופי. הסבר כל שאילתה בשורה אחת, כדי שאוכל לשנות אותה.
+3. חפש בעצמך. אפשר להשתמש בכרום שלי.
+4. החזר טבלה של 5 עד 10 הפטנטים הקרובים ביותר: שם, מספר, קישור, ומה הוא מגן עליו בשורה אחת. רק פטנטים שפתחת בעצמך. אל תמציא מספרי פטנטים. שמור את הטבלה בקובץ בתיקייה.
+
+הרעיון שלי בכמה מילים: [משפט או שניים, בלי החלק הסודי. עובדים על הערכה? כתבו: הרעיון בטיוטת הרעיון שבתיקייה]</textarea>
+    <div class="btns"><button type="button" class="cbtn" data-copy="t-3b">העתק</button><button type="button" class="rbtn" data-reset="t-3b">החזרת הנוסח המקורי</button></div>
+  </div>
+    <p>אחרי שפתחתם את שלושת הקרובים:</p>
+  <div class="copy">
+    <label for="t-3b2">אפשר לערוך כאן לפני ההעתקה</label>
+<textarea id="t-3b2" rows="4">פתחתי את שלושת הפטנטים הקרובים ביותר, וקראתי בכל אחד את התקציר, את התביעה הראשונה ושרטוט אחד. הנה מה שמצאתי: [הדביקו כאן את התקצירים והתביעות הראשונות]. הכן טבלה: החלקים של הרעיון שלי מול כל פטנט. אחר כך אמור לי מה באמת שונה ברעיון שלי. היה קפדן.</textarea>
+    <div class="btns"><button type="button" class="cbtn" data-copy="t-3b2">העתק</button><button type="button" class="rbtn" data-reset="t-3b2">החזרת הנוסח המקורי</button></div>
+  </div>
+    <p class="ok">הצלחתם אם: פתחתם שלושה פטנטים, וקלוד אמר מה שונה.</p>
+    <div class="warn">
+      <p><b>מה חשוב לדעת:</b></p>
+      <ul>
+        <li>זה לא ייעוץ משפטי. לפני הגשה - עורך או עורכת פטנטים.</li>
+        <li>לא מצאתם כלום? זה לא אומר שזה חדש.</li>
+        <li>גם סוכן ממציא מספרי פטנטים. פותחים כל מספר.</li>
+        <li>את החלק הסודי לא מכניסים. ובודקים את מתג האימון בהגדרות הפרטיות.</li>
+      </ul>
+    </div>
+    <p class="meta">המאגרים, ופגישה בחינם עם בוחן פטנטים: בסעיף <a href="#sources">פטנטים ורשות החדשנות</a>.</p>
+  </div>
+
+  <div class="ex">
+    <h3>מסלול ג': פסקת החדשנות</h3>
+    <p>בודק ברשות החדשנות מחפש ראיות, לא סופרלטיבים. בטיוטה שבערכה כתוב "מהפכני, ראשון בעולם, אין מתחרים". כאן קלוד קורא אותה כמו בודק, ובונה אותה מחדש רק ממה שיש בתיקייה.</p>
+    <p class="meta">הקבצים: טיוטת פסקת החדשנות, הראיונות, הסקר וקובץ הניסוי.</p>
+  <div class="copy">
+    <label for="t-3c">אפשר לערוך כאן לפני ההעתקה</label>
+<textarea id="t-3c" rows="4">קח את התפקיד של בודק ברשות החדשנות, במסלול תנופה. דרג את פסקת החדשנות לפי אמות המידה של המסלול. סמן כל טענה שאין לה ראיה בקבצים שבתיקייה. אחר כך כתוב אותה מחדש - רק ממה שיש בתיקייה - ורשום מה חסר כדי לחזק אותה. אל תמציא תוצאות, מספרים או מקורות.</textarea>
+    <div class="btns"><button type="button" class="cbtn" data-copy="t-3c">העתק</button><button type="button" class="rbtn" data-reset="t-3c">החזרת הנוסח המקורי</button></div>
+  </div>
+    <p class="ok">הצלחתם אם: כל טענה בפסקה החדשה מפנה לראיה.</p>
+    <p><b>מה מחזק את פסקת החדשנות</b> (לפי ההסברים בעמוד של רשות החדשנות):</p>
+    <ul>
+      <li>מהי ליבת החדשנות, ובמה היא שונה ממה שקיים.</li>
+      <li>לא רק חיבור של טכנולוגיות קיימות, אלא יתרון שאפשר להגן עליו בקניין רוחני.</li>
+      <li>מהן אי הוודאויות המרכזיות, ואיך התוכנית תבדוק אותן.</li>
+    </ul>
+    <p><b>שבע אמות המידה - הדוגמה: מסלול תנופה</b>, המסלול של הרשות ליזמים בשלב מוקדם:</p>
+    <ol>
+      <li>רמת החדשנות הטכנולוגית ומידת הייחודיות</li>
+      <li>רמת האתגרים במימוש</li>
+      <li>יכולות המבקש (עסקיות וטכנולוגיות)</li>
+      <li>ישימות התוכנית</li>
+      <li>פוטנציאל הצמיחה העסקי-כלכלי</li>
+      <li>פוטנציאל התרומה הטכנולוגית והתעסוקתית לכלכלה הישראלית</li>
+      <li>התרומה של המענק לקידום לקראת גיוס הון</li>
+    </ol>
+    <p class="tip"><b>המיזם שלכם?</b> שימו בתיקייה את הטיוטה שלכם ואת הראיות שיש לכם - ראיונות, נתונים, ניסויים - ובקשו אותו דבר. בלי החלק הסודי.</p>
+  </div>
+
+  <div class="ex">
+    <h3>בונוס: מצגת פיץ'</h3>
+    <p>מצגת קצרה למשקיע או לשותף, שנבנית מהחומר שכבר יש בתיקייה. כשהיא נבנית מהטבלאות, היא אומרת רק את מה שיש לו מקור.</p>
+  <div class="copy">
+    <label for="t-3d">אפשר לערוך כאן לפני ההעתקה</label>
+<textarea id="t-3d" rows="8">קרא את הטבלאות והקבצים שבנינו בתיקייה. בנה מצגת פיץ' של 8 שקופיות כקובץ אחד, דף אינטרנט שעובד כמו מצגת:
+בעיה, פתרון, למה עכשיו, שוק, תחרות, מודל עסקי, צוות, ומה אנחנו מבקשים.
+כללים:
+- רק מה שיש לו מקור מוצג כעובדה. מה שאין לו מקור נכתב בצורה "אנחנו מאמינים ש...".
+- בלי מספרים, לוגואים או ציטוטים מומצאים.
+- טקסט גדול, רעיון אחד בכל שקופית.
+- מקשי החיצים ומקש הרווח עוברים בין השקופיות.</textarea>
+    <div class="btns"><button type="button" class="cbtn" data-copy="t-3d">העתק</button><button type="button" class="rbtn" data-reset="t-3d">החזרת הנוסח המקורי</button></div>
+  </div>
+    <p>פתחו את הדף: לחצו על שם הקובץ בצ'אט, והוא ייפתח בחלונית הדפדפן שבתוך האפליקציה. או לחיצה כפולה על הקובץ בתיקייה. הדף נפתח בלי גרפים או בלי עיצוב? לחצו על <span class="en">Load web content</span>.</p>
+    <p class="ok">הצלחתם אם: המצגת נפתחת, ואפשר לעבור בה בין השקופיות במקשי החיצים.</p>
+  </div>
+</section>
+
+<section id="project" aria-labelledby="h-project">
+  <h2 id="h-project">תרגול 4: קלוד מראיין אתכם על המיזם</h2>
+  <p>ככה ממשיכים לבד אחרי הערב: קלוד כותב קובץ הוראות למיזם, ובפעם הבאה שתפתחו את התיקייה הוא כבר מכיר אותו.</p>
+  <p class="meta">פתחו סשן חדש על התיקייה של המיזם שלכם, או על "המיזם שלי" שבערכה, והדביקו:</p>
+  <div class="copy">
+    <label for="t-4">אפשר לערוך כאן לפני ההעתקה</label>
+<textarea id="t-4" rows="3">ראיין אותי. שאל שאלה אחת בכל פעם על המיזם שלי: מה הבעיה, ולמי. מה כבר ידוע, ומה עוד הנחה. אילו קבצים חשובים, ומה אסור לשנות. בסוף כתוב קובץ CLAUDE.md בתיקייה הזו, שמתאר את המיזם.</textarea>
+    <div class="btns"><button type="button" class="cbtn" data-copy="t-4">העתק</button><button type="button" class="rbtn" data-reset="t-4">החזרת הנוסח המקורי</button></div>
+  </div>
+  <p>ואז פתחו סשן חדש על אותה תיקייה, ושאלו:</p>
+  <div class="copy">
+    <label for="t-4b">אפשר לערוך כאן לפני ההעתקה</label>
+<textarea id="t-4b" rows="1">מה אתה יודע על המיזם שלי?</textarea>
+    <div class="btns"><button type="button" class="cbtn" data-copy="t-4b">העתק</button><button type="button" class="rbtn" data-reset="t-4b">החזרת הנוסח המקורי</button></div>
+  </div>
+  <p class="ok">הצלחתם אם: בסשן החדש קלוד מתאר את המיזם שלכם, בלי שסיפרתם לו שוב.</p>
+</section>
+
+<section id="ask" aria-labelledby="h-ask">
+  <h2 id="h-ask">איך מבקשים מסוכן</h2>
+  <p>ארבעה חלקים: <b>מטרה</b> (מה רוצים שיהיה בסוף), <b>הקשר</b> (על אילו קבצים, ובשביל מי), <b>גבולות</b> (במה לא לגעת), ו<b>מתי זה מוכן</b>. ותמיד: התחילו ב-<span class="en">Plan</span>, ובקשו שישאל שאלות.</p>
+  <div class="copy">
+    <label for="t-5">השלימו כאן את החלקים החסרים, ואז העתיקו</label>
+<textarea id="t-5" rows="6">אני רוצה ש[מה רוצים שיהיה בסוף].
+הקבצים שרלוונטיים: [על אילו קבצים לעבוד].
+אל תשנה: [מה אסור לגעת בו].
+זה מוכן כש[איך נראה סיום טוב].
+לפני שאתה מתחיל, שאל אותי שאלות.</textarea>
+    <div class="btns"><button type="button" class="cbtn" data-copy="t-5">העתק</button><button type="button" class="rbtn" data-reset="t-5">החזרת הנוסח המקורי</button></div>
+  </div>
+  <p class="tip"><b>תהליך בחמישה צעדים:</b> מתכננים ב-<span class="en">Plan</span> &middot; קוראים ומתקנים במילים &middot; מאשרים &middot; על דוגמה קטנה קודם &middot; עובד? מרחיבים, ושומרים את מה שלמדנו בקובץ <span class="en">CLAUDE.md</span>.</p>
+  <p>ובסוף: בדקו. גם סוכן טועה, ובביטחון מלא.</p>
+</section>
+
+<section id="sources" aria-labelledby="h-sources">
+  <h2 id="h-sources">מאגרי פטנטים, ורשות החדשנות</h2>
+  <p><b>ארבעה מאגרי פטנטים חינמיים:</b></p>
+  <ul>
+    <li><a href="https://patents.google.com/">גוגל פטנטים</a> - הכי קל, ומכסה את כל העולם.</li>
+    <li><a href="https://israelpatents.justice.gov.il/">המאגר של רשות הפטנטים</a> - פטנטים ובקשות בישראל.</li>
+    <li><a href="https://patentscope.wipo.int/">המאגר של וויפו</a>, הארגון העולמי לקניין רוחני - בקשות בינלאומיות.</li>
+    <li><a href="https://worldwide.espacenet.com/">המאגר של משרד הפטנטים האירופי</a>.</li>
+  </ul>
+  <p class="tip"><b>מגישים לתנופה?</b> רשות הפטנטים נותנת פגישה בחינם עם בוחן פטנטים, עד 3 שעות, לעזרה בחיפוש - רק אם הרעיון עוד לא הוגש כפטנט. <a href="https://www.gov.il/he/pages/patent-search-assistance">הפרטים וההרשמה באתר הממשלה</a> (העמוד עודכן ב-31.12.2025).</p>
+  <p><b>רשות החדשנות - הדוגמה: מסלול תנופה.</b> המסלול של הרשות ליזמים בשלב מוקדם: עד 80% מהתקציב המאושר, ועד 200 אלף ש"ח ל-12 חודשים. לא צריך חברה כדי להגיש. המחזור הבא נסגר ב-21.12.2026 ב-12:00.</p>
+  <p><a href="https://innovationisrael.org.il/programs/%D7%9E%D7%A1%D7%9C%D7%95%D7%9C-%D7%AA%D7%A0%D7%95%D7%A4%D7%94/">העמוד של מסלול תנופה באתר רשות החדשנות</a></p>
+  <p class="meta">נבדק ב-7.12.2026. לפני הגשה, בדקו את הפרטים בעמוד עצמו.</p>
+</section>
+
+<section id="trouble" aria-labelledby="h-trouble">
+  <h2 id="h-trouble">כשמשהו לא עובד</h2>
+  <table>
+    <thead><tr><th scope="col">מה קורה</th><th scope="col">מה עושים</th></tr></thead>
+    <tbody>
+      <tr><td>אין <span class="en">Code</span>, או מופיע "שדרוג"</td><td>המנוי לא פעיל, או שנכנסתם עם חשבון אחר. המנוי החינמי לא כולל את קלוד קוד.</td></tr>
+      <tr><td>הכניסה מבקשת קוד</td><td>זו הכניסה הרגילה: הקוד מגיע למייל.</td></tr>
+      <tr><td>הוא לא רואה את הקובץ</td><td>בדקו שבחרתם את התיקייה הנכונה.</td></tr>
+      <tr><td>קופצת שאלת אישור</td><td>קראו מה הוא מבקש לעשות, ואשרו או סרבו.</td></tr>
+      <tr><td>קלוד פותח דפדפן משלו, ולא את הכרום</td><td>בהגדרות של האפליקציה בחרו
+        <span class="en">Chrome</span>
+        תחת
+        <span class="en">Preferred browser</span>
+        . ואז כתבו לקלוד שעברתם לכרום, או פתחו סשן חדש.</td></tr>
+      <tr><td>התוסף לכרום לא מתחבר</td><td>בדקו שהתחברתם בתוסף לאותו חשבון של קלוד קוד, ושהמנוי בתשלום.</td></tr>
+      <tr><td>קלוד עוצר בדף כניסה או בבדיקת "אני לא רובוט"</td><td>זה בכוונה: את הכניסה עושים בעצמכם, ואז אומרים לו להמשיך.</td></tr>
+      <tr><td>הוא הלך לכיוון לא נכון</td><td>עצרו ב-<span class="en">Esc</span>, תקנו במילים, או חזרו אחורה מהתפריט של ההודעה.</td></tr>
+      <tr><td>הגעתם למגבלת השימוש</td><td>חכו שהחלון יתחדש: 5 שעות מההודעה הראשונה. בכרטיס שמופיע אפשר לסמן המשך אוטומטי כשהמגבלה מתחדשת. בינתיים ממשיכים יחד עם מי שיושב לידכם. יש גם תקרה שבועית.</td></tr>
+    </tbody>
+  </table>
+  <p>ועוד: הרימו יד, ואני מגיע.</p>
+</section>
+
+<section id="privacy" aria-labelledby="h-privacy">
+  <h2 id="h-privacy">פרטיות: מה הכלי רואה, ומה לא מכניסים</h2>
+  <ul>
+    <li><b>רואה:</b> את התיקייה שבחרתם. כדי לצאת ממנה הוא צריך אישור. אבל פקודה שאישרתם יכולה לגעת בכל מה שהמשתמש שלכם במחשב נוגע בו.</li>
+    <li><b>נשלח לאנתרופיק:</b> מה שקלוד קורא, לפי הצורך. מוצפן בדרך.</li>
+    <li><b>במנוי אישי:</b> מתג בהגדרות הפרטיות קובע אם השיחות משמשות לשיפור המודלים. כבוי: נשמר 30 יום. דלוק: עד 5 שנים. כדאי לבדוק אותו.</li>
+    <li><b>מה עושים:</b> תיקייה נפרדת לכל מיזם, רק עם הקבצים שצריך. במקום שמות של מטופלים ומרואיינים אפשר לכתוב מספרים. וקוראים מה קלוד מבקש לעשות, לפני שמאשרים.</li>
+    <li class="warn"><b>אל תכניסו:</b> את החלק הסודי של ההמצאה - במיוחד לפני שהוגשה בקשת פטנט. וגם לא פרטים מזהים של מטופלים ומרואיינים, מידע רפואי וסיסמאות.</li>
+    <li><b>התוסף לכרום</b> פועל בשמכם, בחשבונות שאתם מחוברים אליהם. מאשרים כל שליחה.</li>
+  </ul>
+</section>
+
+<section id="next" aria-labelledby="h-next">
+  <h2 id="h-next">מה לוקחים הביתה, ואיך ממשיכים לבד</h2>
+  <ol>
+    <li>תיקייה אחת לכל מיזם.</li>
+    <li>קודם <span class="en">Plan</span>, אחר כך ביצוע.</li>
+    <li>כל טענה - עם מקור, או מסומנת כהנחה.</li>
+    <li>כל מספר וכל פטנט - פותחים את המקור.</li>
+    <li>בלי סודות, ובלי פרטים מזהים.</li>
+  </ol>
+  <p class="tip"><b>ממשיכים לבד:</b> הדף הזה והערכה נשארים באוויר. כשתרצו להתקדם: כישורים
+    (<span class="en">Skills</span>)
+    , חיבור לכלים שאתם כבר עובדים בהם, ומשימות שרצות לבד בשעה קבועה.</p>
+</section>
+
+<section id="contact" aria-labelledby="h-contact">
+  <h2 id="h-contact">יצירת קשר</h2>
+  <p>תום הגלעדי &middot;
+    <a href="mailto:tomhagiladi@gmail.com" class="en">tomhagiladi@gmail.com</a>
+    &middot; <a href="https://www.tomhagiladi.com/">האתר של תום הגלעדי</a></p>
+</section>
+
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="accessibility-statement" id="accessibility">
+      <h2>הצהרת נגישות</h2>
+      <p>אתר זה עומד בדרישות תקנות שוויון זכויות לאנשים עם מוגבלות (התאמות נגישות לשירות), התשע"ג-2013, ותקן ישראלי ת"י 5568 המבוסס על הנחיות
+      <span lang="en" dir="ltr">WCAG 2.0</span>
+      ברמה
+      <span lang="en" dir="ltr">AA</span>
+      .</p>
+      <p>אם נתקלתם בבעיית נגישות באתר, אנא פנו אלינו ונשמח לסייע:</p>
+      <p><strong>רכז נגישות:</strong> תום הגלעדי<br>
+      <strong>אימייל:</strong>
+      <a href="mailto:tomhagiladi@gmail.com" lang="en" dir="ltr">tomhagiladi@gmail.com</a></p>
+    </div>
+  </div>
+</footer>
+
+<div id="live" aria-live="polite" data-copy="העתק" data-copied="הועתק" data-live-copied="הטקסט הועתק" data-live-reset="הנוסח המקורי הוחזר" data-scroll="טבלה נגללת"></div>
+<script>
+var live=document.getElementById('live'), L=live.dataset;
+document.querySelectorAll('table').forEach(function(table){
+  var w=document.createElement('div');
+  w.className='table-scroll-wrapper'; w.setAttribute('tabindex','0'); w.setAttribute('role','region'); w.setAttribute('aria-label',L.scroll);
+  table.parentNode.insertBefore(w,table); w.appendChild(table);
+});
+// editable prompts: grow with their text, remember the original for reset
+function grow(t){ t.style.height='auto'; t.style.height=(t.scrollHeight+4)+'px'; }
+document.querySelectorAll('.copy textarea').forEach(function(t){
+  t.dataset.original=t.value; grow(t);
+  t.addEventListener('input',function(){ grow(t); });
+});
+addEventListener('resize',function(){ document.querySelectorAll('.copy textarea').forEach(grow); });
+function copyText(text,btn){
+  function ok(){ btn.textContent=L.copied; btn.classList.add('done'); live.textContent=L.liveCopied; setTimeout(function(){btn.textContent=L.copy;btn.classList.remove('done');},1800); }
+  function fallback(){ var ta=document.createElement('textarea'); ta.value=text; ta.setAttribute('readonly',''); ta.style.position='absolute'; ta.style.right='-9999px'; document.body.appendChild(ta); ta.select(); try{document.execCommand('copy'); ok();}catch(e){} document.body.removeChild(ta); }
+  if(navigator.clipboard&&window.isSecureContext){ navigator.clipboard.writeText(text).then(ok,fallback); } else { fallback(); }
+}
+document.querySelectorAll('.cbtn').forEach(function(btn){
+  btn.addEventListener('click',function(){
+    var el=document.getElementById(btn.getAttribute('data-copy'));
+    copyText(el.tagName==='TEXTAREA' ? el.value.trim() : el.innerText.trim(), btn);
+  });
+});
+document.querySelectorAll('.rbtn').forEach(function(btn){
+  btn.addEventListener('click',function(){
+    var t=document.getElementById(btn.getAttribute('data-reset'));
+    t.value=t.dataset.original; grow(t); live.textContent=L.liveReset;
+  });
+});
+</script>
+</body>
+</html>
